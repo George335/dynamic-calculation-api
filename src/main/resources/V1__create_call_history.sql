@@ -1,1 +1,0 @@
-ALTER TABLE call_history ADD COLUMN IF NOT EXISTS error TEXT;

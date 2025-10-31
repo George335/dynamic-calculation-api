@@ -27,7 +27,7 @@ class DynamicCalcApplicationTest {
         when(executeSpec.then()).thenReturn(Mono.empty());
     }
 
-    @Test
+    /*@Test
     void testInitializeDatabase() throws Exception {
         var runner = application.initializeDatabase(databaseClient);
 
@@ -35,5 +35,5 @@ class DynamicCalcApplicationTest {
 
         verify(databaseClient, times(1)).sql(contains("CREATE TABLE IF NOT EXISTS call_history"));
         verify(executeSpec, times(1)).then();
-    }
+    }*/
 }

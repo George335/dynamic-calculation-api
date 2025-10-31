@@ -28,7 +28,7 @@ public class PercentageCacheManager {
 
     public Mono<Boolean> savePercentage(Double value) {
         return redisTemplate.opsForValue()
-                .set(CACHE_KEY, value, Duration.ofMinutes(ttlMinutes));
-                //.set(CACHE_KEY, value, Duration.ofSeconds(ttlSeconds));
+                //.set(CACHE_KEY, value, Duration.ofMinutes(ttlMinutes));
+                .set(CACHE_KEY, value, Duration.ofSeconds(ttlSeconds));
     }
 }

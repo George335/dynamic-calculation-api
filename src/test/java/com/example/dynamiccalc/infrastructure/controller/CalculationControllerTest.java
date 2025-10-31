@@ -6,7 +6,7 @@ import com.example.dynamiccalc.application.dto.CalculationRequestDTO;
 import com.example.dynamiccalc.application.dto.CalculationResponseDTO;
 import com.example.dynamiccalc.application.dto.CallHistoryDTO;
 import com.example.dynamiccalc.domain.entity.CallHistory;
-import com.example.dynamiccalc.mapper.CallHistoryMapper;
+import com.example.dynamiccalc.application.mapper.CallHistoryMapper;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.mockito.Mockito;

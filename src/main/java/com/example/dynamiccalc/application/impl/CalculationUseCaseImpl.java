@@ -4,7 +4,6 @@ import com.example.dynamiccalc.application.CalculationUseCase;
 import com.example.dynamiccalc.application.dto.CalculationResponseDTO;
 import com.example.dynamiccalc.domain.model.PercentageSource;
 import com.example.dynamiccalc.domain.port.PercentageProvider;
-import com.example.dynamiccalc.domain.service.CallHistoryService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;

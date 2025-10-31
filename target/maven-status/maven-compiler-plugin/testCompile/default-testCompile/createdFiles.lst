@@ -1,0 +1,12 @@
+com\example\dynamiccalc\application\impl\HistoryUseCaseImplTest.class
+com\example\dynamiccalc\config\RedisConfigTest.class
+com\example\dynamiccalc\DynamicCalcApplicationTest.class
+com\example\dynamiccalc\domain\service\CallHistoryServiceTest.class
+com\example\dynamiccalc\infrastructure\cache\PercentageCacheManagerTest.class
+com\example\dynamiccalc\infrastructure\adapter\CachedPercentageProviderTest.class
+com\example\dynamiccalc\infrastructure\handler\GlobalExceptionHandlerTest.class
+com\example\dynamiccalc\mapper\CallHistoryMapperImplTest.class
+com\example\dynamiccalc\application\impl\CalculationUseCaseImplTest.class
+com\example\dynamiccalc\infrastructure\controller\CalculationControllerTest.class
+com\example\dynamiccalc\infrastructure\external\PercentageClientTest.class
+com\example\dynamiccalc\domain\exception\InvalidRequestExceptionTest.class

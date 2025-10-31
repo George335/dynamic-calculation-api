@@ -1,7 +1,7 @@
 package com.example.dynamiccalc.infrastructure.handler;
 
 import com.example.dynamiccalc.domain.exception.ExternalServiceUnavailableException;
-import com.example.dynamiccalc.domain.service.CallHistoryService;
+import com.example.dynamiccalc.application.impl.CallHistoryService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.mockito.*;

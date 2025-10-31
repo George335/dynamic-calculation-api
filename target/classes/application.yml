@@ -1,0 +1,84 @@
+spring:
+  application:
+    name: dynamic-calculation-api
+
+  # =======================
+  # CONFIGURACIÓN REDIS
+  # =======================
+  data:
+    redis:
+      host: ${REDIS_SERVER}
+      port: ${REDIS_PORT}
+      password: ${REDIS_PASSWORD}
+      timeout: 60000
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
+          max-wait: -1ms
+
+  # =======================
+  # CONFIGURACIÓN R2DBC
+  # =======================
+  r2dbc:
+    url: ${SPRING_R2DBC_URL}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD:admin}
+    repositories:
+      enabled: true
+
+  # =======================
+  # CONFIGURACIÓN CREACIÓN DE TABLAS
+  # =======================
+  sql:
+    init:
+      mode: always
+
+  #flyway:
+    #enabled: true
+    #locations: classpath:db/migration
+
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    driver-class-name: ${SPRING_DATASOURCE_DRIVER_CLASS_NAME:org.postgresql.Driver}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD:admin}
+
+  # =======================
+  # SWAGGER / SPRINGDOC
+  # =======================
+  doc:
+    api-docs:
+      path: /v3/api-docs
+    swagger-ui:
+      path: /swagger-ui.html
+
+server:
+  port: 8082
+
+# =======================
+# LOGGING
+# =======================
+logging:
+  level:
+    root: INFO
+    org.springframework.r2dbc: DEBUG
+    io.r2dbc.postgresql: DEBUG
+    org.springframework.r2dbc.core: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} %-5level %logger{36} - %msg%n"
+
+# =======================
+# CUSTOM PROPERTIES
+# =======================
+app:
+  cache:
+    ttl-minutes: 30
+  external-service:
+    percentage-url: http://lo
+
+cache:
+  percentage:
+    ttl: 30 # minutos
+    ttl-seconds: 30 # 30 segundos

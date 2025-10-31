@@ -27,7 +27,7 @@ public class CallHistory {
 
     private String response;
 
-    @Transient
+    //@Transient
     private String error;
 
     private LocalDateTime timestamp;

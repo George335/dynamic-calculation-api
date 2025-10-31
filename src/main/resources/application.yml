@@ -28,13 +28,16 @@ spring:
     repositories:
       enabled: true
 
+  # =======================
+  # CONFIGURACIÓN CREACIÓN DE TABLAS
+  # =======================
   sql:
     init:
       mode: always
 
-  flyway:
-    enabled: true
-    locations: classpath:db/migration
+  #flyway:
+    #enabled: true
+    #locations: classpath:db/migration
 
   datasource:
     url: ${SPRING_DATASOURCE_URL}

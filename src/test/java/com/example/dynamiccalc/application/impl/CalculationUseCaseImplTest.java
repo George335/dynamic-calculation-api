@@ -2,7 +2,6 @@ package com.example.dynamiccalc.application.impl;
 
 import com.example.dynamiccalc.domain.model.PercentageSource;
 import com.example.dynamiccalc.domain.port.PercentageProvider;
-import com.example.dynamiccalc.domain.service.CallHistoryService;
 import com.example.dynamiccalc.application.dto.CalculationResponseDTO;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

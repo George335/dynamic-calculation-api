@@ -1,0 +1,12 @@
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\infrastructure\external\PercentageClientTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\infrastructure\cache\PercentageCacheManagerTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\DynamicCalcApplicationTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\infrastructure\adapter\CachedPercentageProviderTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\infrastructure\controller\CalculationControllerTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\application\impl\HistoryUseCaseImplTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\config\RedisConfigTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\application\impl\CalculationUseCaseImplTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\domain\exception\InvalidRequestExceptionTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\domain\service\CallHistoryServiceTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\infrastructure\handler\GlobalExceptionHandlerTest.java
+C:\apps_backend\dynamic-calculation-api\src\test\java\com\example\dynamiccalc\mapper\CallHistoryMapperImplTest.java

@@ -1,7 +1,8 @@
 package com.example.dynamiccalc.domain.service;
 
+import com.example.dynamiccalc.application.impl.CallHistoryService;
 import com.example.dynamiccalc.domain.entity.CallHistory;
-import com.example.dynamiccalc.domain.repository.CallHistoryRepository;
+import com.example.dynamiccalc.domain.port.CallHistoryRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.mockito.*;

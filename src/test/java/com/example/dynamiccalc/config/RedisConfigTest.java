@@ -1,5 +1,6 @@
 package com.example.dynamiccalc.config;
 
+import com.example.dynamiccalc.infrastructure.config.RedisConfig;
 import org.junit.jupiter.api.Test;
 import org.springframework.data.redis.connection.ReactiveRedisConnectionFactory;
 import org.springframework.data.redis.core.ReactiveRedisTemplate;

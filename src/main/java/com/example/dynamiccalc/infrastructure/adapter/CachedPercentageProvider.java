@@ -22,7 +22,7 @@ public class CachedPercentageProvider implements PercentageProvider {
     public Mono<PercentageSource> getPercentage() {
         return cacheManager.getPercentage()
                 .map(p -> {
-                    log.info("⚡ Usando valor desde CACHE: {}", p);
+                    log.info("Usando valor desde CACHE: {}", p);
                     return new PercentageSource(p, "CACHE");
                 })
                 .switchIfEmpty(fetchFromExternalService());

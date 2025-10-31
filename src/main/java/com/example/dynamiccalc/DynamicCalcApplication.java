@@ -12,7 +12,7 @@ public class DynamicCalcApplication {
         SpringApplication.run(DynamicCalcApplication.class, args);
     }
 
-    @Bean
+    /*@Bean
     public ApplicationRunner initializeDatabase(DatabaseClient client) {
         return args -> client.sql("""
         CREATE TABLE IF NOT EXISTS call_history (
@@ -20,6 +20,7 @@ public class DynamicCalcApplication {
                                      endpoint VARCHAR(255),
                                      parameters TEXT,
                                      response TEXT,
+                                     error TEXT,
                                      timestamp TIMESTAMP
                                  );
     """)
@@ -27,5 +28,5 @@ public class DynamicCalcApplication {
                 .doOnSuccess(unused -> System.out.println("Tabla 'call_history' creada o ya existía."))
                 .doOnError(error -> System.err.println("Error al crear la tabla: " + error.getMessage()))
                 .subscribe();
-    }
+    }*/
 }

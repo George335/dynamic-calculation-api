@@ -5,7 +5,7 @@ import com.example.dynamiccalc.application.HistoryUseCase;
 import com.example.dynamiccalc.application.dto.CalculationRequestDTO;
 import com.example.dynamiccalc.application.dto.CalculationResponseDTO;
 import com.example.dynamiccalc.application.dto.CallHistoryDTO;
-import com.example.dynamiccalc.mapper.CallHistoryMapper;
+import com.example.dynamiccalc.application.mapper.CallHistoryMapper;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

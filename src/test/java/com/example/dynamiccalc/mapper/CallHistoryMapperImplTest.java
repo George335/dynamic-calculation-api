@@ -1,6 +1,7 @@
 package com.example.dynamiccalc.mapper;
 
 import com.example.dynamiccalc.application.dto.CallHistoryDTO;
+import com.example.dynamiccalc.application.mapper.CallHistoryMapperImpl;
 import com.example.dynamiccalc.domain.entity.CallHistory;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

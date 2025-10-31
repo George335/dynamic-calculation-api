@@ -7,5 +7,6 @@ import reactor.core.publisher.Mono;
 public class PercentageClient {
     public Mono<Double> getPercentage() {
         return Mono.just(10.0);
+        //return Mono.error(new com.example.dynamiccalc.domain.exception.ExternalServiceUnavailableException("No percentage available"));
     }
 }
